@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env.*
+results/runs/
+*.aux
+*.log
+*.out
+*.toc
+
+# Archives et versions intermédiaires conservées sur le poste
+/Etat_Projet_PowerBI.docx
+/rapport_latex_source.zip
+/Rapport_Projet_Superstore_MOUATE_MASSOUANE.pdf
+/Superstore_Rapport.pdf

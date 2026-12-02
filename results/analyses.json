@@ -1,0 +1,2697 @@
+{
+  "run_at": {
+    "$date": "2026-11-23T14:45:22.540Z"
+  },
+  "source_collection": "superstore.sales_clean",
+  "kpi_global": {
+    "quantity": 37873,
+    "lines": 9994,
+    "sales": 2297200.86,
+    "profit": 286397.02,
+    "margin": 0.1247,
+    "orders": 5009,
+    "customers": 793,
+    "avg_order_value": 458.61,
+    "avg_ship_days_line": 3.9582,
+    "avg_ship_days_order": 3.9574765422239966,
+    "orders_with_several_ship_modes": 0
+  },
+  "monthly": [
+    {
+      "quantity": 284,
+      "orders": 32,
+      "year": 2014,
+      "month": "2014-01",
+      "sales": 14236.9,
+      "profit": 2450.19,
+      "margin": 0.1721,
+      "ytd_sales": 14236.9,
+      "ytd_profit": 2450.19,
+      "cumulative_sales": 14236.9
+    },
+    {
+      "quantity": 159,
+      "orders": 28,
+      "year": 2014,
+      "month": "2014-02",
+      "sales": 4519.89,
+      "profit": 862.31,
+      "margin": 0.1908,
+      "ytd_sales": 18756.79,
+      "ytd_profit": 3312.5,
+      "cumulative_sales": 18756.79
+    },
+    {
+      "quantity": 585,
+      "orders": 71,
+      "year": 2014,
+      "month": "2014-03",
+      "sales": 55691.01,
+      "profit": 498.73,
+      "margin": 0.009,
+      "ytd_sales": 74447.8,
+      "ytd_profit": 3811.23,
+      "cumulative_sales": 74447.8
+    },
+    {
+      "quantity": 536,
+      "orders": 66,
+      "year": 2014,
+      "month": "2014-04",
+      "sales": 28295.35,
+      "profit": 3488.84,
+      "margin": 0.1233,
+      "ytd_sales": 102743.14,
+      "ytd_profit": 7300.06,
+      "cumulative_sales": 102743.14
+    },
+    {
+      "quantity": 466,
+      "orders": 69,
+      "year": 2014,
+      "month": "2014-05",
+      "sales": 23648.29,
+      "profit": 2738.71,
+      "margin": 0.1158,
+      "ytd_sales": 126391.43,
+      "ytd_profit": 10038.77,
+      "cumulative_sales": 126391.43
+    },
+    {
+      "quantity": 521,
+      "orders": 66,
+      "year": 2014,
+      "month": "2014-06",
+      "sales": 34595.13,
+      "profit": 4976.52,
+      "margin": 0.1439,
+      "ytd_sales": 160986.56,
+      "ytd_profit": 15015.3,
+      "cumulative_sales": 160986.56
+    },
+    {
+      "quantity": 550,
+      "orders": 65,
+      "year": 2014,
+      "month": "2014-07",
+      "sales": 33946.39,
+      "profit": -841.48,
+      "margin": -0.0248,
+      "ytd_sales": 194932.95,
+      "ytd_profit": 14173.82,
+      "cumulative_sales": 194932.95
+    },
+    {
+      "quantity": 609,
+      "orders": 72,
+      "year": 2014,
+      "month": "2014-08",
+      "sales": 27909.47,
+      "profit": 5318.1,
+      "margin": 0.1905,
+      "ytd_sales": 222842.42,
+      "ytd_profit": 19491.92,
+      "cumulative_sales": 222842.42
+    },
+    {
+      "quantity": 1000,
+      "orders": 130,
+      "year": 2014,
+      "month": "2014-09",
+      "sales": 81777.35,
+      "profit": 8328.1,
+      "margin": 0.1018,
+      "ytd_sales": 304619.77,
+      "ytd_profit": 27820.02,
+      "cumulative_sales": 304619.77
+    },
+    {
+      "quantity": 573,
+      "orders": 78,
+      "year": 2014,
+      "month": "2014-10",
+      "sales": 31453.39,
+      "profit": 3448.26,
+      "margin": 0.1096,
+      "ytd_sales": 336073.16,
+      "ytd_profit": 31268.28,
+      "cumulative_sales": 336073.16
+    },
+    {
+      "quantity": 1219,
+      "orders": 151,
+      "year": 2014,
+      "month": "2014-11",
+      "sales": 78628.72,
+      "profit": 9292.13,
+      "margin": 0.1182,
+      "ytd_sales": 414701.88,
+      "ytd_profit": 40560.4,
+      "cumulative_sales": 414701.88
+    },
+    {
+      "quantity": 1079,
+      "orders": 141,
+      "year": 2014,
+      "month": "2014-12",
+      "sales": 69545.62,
+      "profit": 8983.57,
+      "margin": 0.1292,
+      "ytd_sales": 484247.5,
+      "ytd_profit": 49543.97,
+      "cumulative_sales": 484247.5
+    },
+    {
+      "quantity": 236,
+      "orders": 29,
+      "year": 2015,
+      "month": "2015-01",
+      "sales": 18174.08,
+      "profit": -3281.01,
+      "margin": -0.1805,
+      "ytd_sales": 18174.08,
+      "ytd_profit": -3281.01,
+      "cumulative_sales": 502421.57
+    },
+    {
+      "quantity": 239,
+      "orders": 36,
+      "year": 2015,
+      "month": "2015-02",
+      "sales": 11951.41,
+      "profit": 2813.85,
+      "margin": 0.2354,
+      "ytd_sales": 30125.49,
+      "ytd_profit": -467.16,
+      "cumulative_sales": 514372.98
+    },
+    {
+      "quantity": 515,
+      "orders": 79,
+      "year": 2015,
+      "month": "2015-03",
+      "sales": 38726.25,
+      "profit": 9732.1,
+      "margin": 0.2513,
+      "ytd_sales": 68851.74,
+      "ytd_profit": 9264.94,
+      "cumulative_sales": 553099.24
+    },
+    {
+      "quantity": 543,
+      "orders": 72,
+      "year": 2015,
+      "month": "2015-04",
+      "sales": 34195.21,
+      "profit": 4187.5,
+      "margin": 0.1225,
+      "ytd_sales": 103046.95,
+      "ytd_profit": 13452.44,
+      "cumulative_sales": 587294.45
+    },
+    {
+      "quantity": 575,
+      "orders": 74,
+      "year": 2015,
+      "month": "2015-05",
+      "sales": 30131.69,
+      "profit": 4667.87,
+      "margin": 0.1549,
+      "ytd_sales": 133178.63,
+      "ytd_profit": 18120.31,
+      "cumulative_sales": 617426.13
+    },
+    {
+      "quantity": 486,
+      "orders": 68,
+      "year": 2015,
+      "month": "2015-06",
+      "sales": 24797.29,
+      "profit": 3335.56,
+      "margin": 0.1345,
+      "ytd_sales": 157975.93,
+      "ytd_profit": 21455.86,
+      "cumulative_sales": 642223.42
+    },
+    {
+      "quantity": 557,
+      "orders": 66,
+      "year": 2015,
+      "month": "2015-07",
+      "sales": 28765.33,
+      "profit": 3288.65,
+      "margin": 0.1143,
+      "ytd_sales": 186741.25,
+      "ytd_profit": 24744.51,
+      "cumulative_sales": 670988.75
+    },
+    {
+      "quantity": 598,
+      "orders": 68,
+      "year": 2015,
+      "month": "2015-08",
+      "sales": 36898.33,
+      "profit": 5355.81,
+      "margin": 0.1452,
+      "ytd_sales": 223639.58,
+      "ytd_profit": 30100.32,
+      "cumulative_sales": 707887.08
+    },
+    {
+      "quantity": 1086,
+      "orders": 140,
+      "year": 2015,
+      "month": "2015-09",
+      "sales": 64595.92,
+      "profit": 8209.16,
+      "margin": 0.1271,
+      "ytd_sales": 288235.5,
+      "ytd_profit": 38309.48,
+      "cumulative_sales": 772483
+    },
+    {
+      "quantity": 631,
+      "orders": 87,
+      "year": 2015,
+      "month": "2015-10",
+      "sales": 31404.92,
+      "profit": 2817.37,
+      "margin": 0.0897,
+      "ytd_sales": 319640.42,
+      "ytd_profit": 41126.85,
+      "cumulative_sales": 803887.92
+    },
+    {
+      "quantity": 1310,
+      "orders": 158,
+      "year": 2015,
+      "month": "2015-11",
+      "sales": 75972.56,
+      "profit": 12474.79,
+      "margin": 0.1642,
+      "ytd_sales": 395612.99,
+      "ytd_profit": 53601.64,
+      "cumulative_sales": 879860.49
+    },
+    {
+      "quantity": 1203,
+      "orders": 161,
+      "year": 2015,
+      "month": "2015-12",
+      "sales": 74919.52,
+      "profit": 8016.97,
+      "margin": 0.107,
+      "ytd_sales": 470532.51,
+      "ytd_profit": 61618.6,
+      "cumulative_sales": 954780.01
+    },
+    {
+      "quantity": 358,
+      "orders": 48,
+      "year": 2016,
+      "month": "2016-01",
+      "sales": 18542.49,
+      "profit": 2824.82,
+      "margin": 0.1523,
+      "ytd_sales": 18542.49,
+      "ytd_profit": 2824.82,
+      "cumulative_sales": 973322.5
+    },
+    {
+      "quantity": 306,
+      "orders": 45,
+      "year": 2016,
+      "month": "2016-02",
+      "sales": 22978.82,
+      "profit": 5004.58,
+      "margin": 0.2178,
+      "ytd_sales": 41521.31,
+      "ytd_profit": 7829.4,
+      "cumulative_sales": 996301.31
+    },
+    {
+      "quantity": 579,
+      "orders": 86,
+      "year": 2016,
+      "month": "2016-03",
+      "sales": 51715.88,
+      "profit": 3611.97,
+      "margin": 0.0698,
+      "ytd_sales": 93237.18,
+      "ytd_profit": 11441.37,
+      "cumulative_sales": 1048017.19
+    },
+    {
+      "quantity": 635,
+      "orders": 89,
+      "year": 2016,
+      "month": "2016-04",
+      "sales": 38750.04,
+      "profit": 2977.81,
+      "margin": 0.0768,
+      "ytd_sales": 131987.22,
+      "ytd_profit": 14419.19,
+      "cumulative_sales": 1086767.23
+    },
+    {
+      "quantity": 863,
+      "orders": 108,
+      "year": 2016,
+      "month": "2016-05",
+      "sales": 56987.73,
+      "profit": 8662.15,
+      "margin": 0.152,
+      "ytd_sales": 188974.95,
+      "ytd_profit": 23081.33,
+      "cumulative_sales": 1143754.96
+    },
+    {
+      "quantity": 742,
+      "orders": 97,
+      "year": 2016,
+      "month": "2016-06",
+      "sales": 40344.53,
+      "profit": 4750.38,
+      "margin": 0.1177,
+      "ytd_sales": 229319.48,
+      "ytd_profit": 27831.71,
+      "cumulative_sales": 1184099.49
+    },
+    {
+      "quantity": 758,
+      "orders": 96,
+      "year": 2016,
+      "month": "2016-07",
+      "sales": 39261.96,
+      "profit": 4432.88,
+      "margin": 0.1129,
+      "ytd_sales": 268581.45,
+      "ytd_profit": 32264.59,
+      "cumulative_sales": 1223361.45
+    },
+    {
+      "quantity": 693,
+      "orders": 90,
+      "year": 2016,
+      "month": "2016-08",
+      "sales": 31115.37,
+      "profit": 2062.07,
+      "margin": 0.0663,
+      "ytd_sales": 299696.82,
+      "ytd_profit": 34326.66,
+      "cumulative_sales": 1254476.83
+    },
+    {
+      "quantity": 1316,
+      "orders": 192,
+      "year": 2016,
+      "month": "2016-09",
+      "sales": 73410.02,
+      "profit": 9328.66,
+      "margin": 0.1271,
+      "ytd_sales": 373106.84,
+      "ytd_profit": 43655.32,
+      "cumulative_sales": 1327886.85
+    },
+    {
+      "quantity": 767,
+      "orders": 105,
+      "year": 2016,
+      "month": "2016-10",
+      "sales": 59687.75,
+      "profit": 16243.14,
+      "margin": 0.2721,
+      "ytd_sales": 432794.59,
+      "ytd_profit": 59898.46,
+      "cumulative_sales": 1387574.6
+    },
+    {
+      "quantity": 1406,
+      "orders": 183,
+      "year": 2016,
+      "month": "2016-11",
+      "sales": 79411.97,
+      "profit": 4011.41,
+      "margin": 0.0505,
+      "ytd_sales": 512206.56,
+      "ytd_profit": 63909.86,
+      "cumulative_sales": 1466986.56
+    },
+    {
+      "quantity": 1414,
+      "orders": 176,
+      "year": 2016,
+      "month": "2016-12",
+      "sales": 96999.04,
+      "profit": 17885.31,
+      "margin": 0.1844,
+      "ytd_sales": 609205.6,
+      "ytd_profit": 81795.17,
+      "cumulative_sales": 1563985.61
+    },
+    {
+      "quantity": 597,
+      "orders": 69,
+      "year": 2017,
+      "month": "2017-01",
+      "sales": 43971.37,
+      "profit": 7140.44,
+      "margin": 0.1624,
+      "ytd_sales": 43971.37,
+      "ytd_profit": 7140.44,
+      "cumulative_sales": 1607956.98
+    },
+    {
+      "quantity": 363,
+      "orders": 53,
+      "year": 2017,
+      "month": "2017-02",
+      "sales": 20301.13,
+      "profit": 1613.87,
+      "margin": 0.0795,
+      "ytd_sales": 64272.51,
+      "ytd_profit": 8754.31,
+      "cumulative_sales": 1628258.11
+    },
+    {
+      "quantity": 885,
+      "orders": 118,
+      "year": 2017,
+      "month": "2017-03",
+      "sales": 58872.35,
+      "profit": 14751.89,
+      "margin": 0.2506,
+      "ytd_sales": 123144.86,
+      "ytd_profit": 23506.2,
+      "cumulative_sales": 1687130.47
+    },
+    {
+      "quantity": 733,
+      "orders": 116,
+      "year": 2017,
+      "month": "2017-04",
+      "sales": 36521.54,
+      "profit": 933.29,
+      "margin": 0.0256,
+      "ytd_sales": 159666.4,
+      "ytd_profit": 24439.49,
+      "cumulative_sales": 1723652
+    },
+    {
+      "quantity": 887,
+      "orders": 118,
+      "year": 2017,
+      "month": "2017-05",
+      "sales": 44261.11,
+      "profit": 6342.58,
+      "margin": 0.1433,
+      "ytd_sales": 203927.51,
+      "ytd_profit": 30782.08,
+      "cumulative_sales": 1767913.11
+    },
+    {
+      "quantity": 931,
+      "orders": 133,
+      "year": 2017,
+      "month": "2017-06",
+      "sales": 52981.73,
+      "profit": 8223.34,
+      "margin": 0.1552,
+      "ytd_sales": 256909.23,
+      "ytd_profit": 39005.41,
+      "cumulative_sales": 1820894.84
+    },
+    {
+      "quantity": 840,
+      "orders": 111,
+      "year": 2017,
+      "month": "2017-07",
+      "sales": 45264.42,
+      "profit": 6952.62,
+      "margin": 0.1536,
+      "ytd_sales": 302173.65,
+      "ytd_profit": 45958.03,
+      "cumulative_sales": 1866159.25
+    },
+    {
+      "quantity": 884,
+      "orders": 111,
+      "year": 2017,
+      "month": "2017-08",
+      "sales": 63120.89,
+      "profit": 9040.96,
+      "margin": 0.1432,
+      "ytd_sales": 365294.54,
+      "ytd_profit": 54998.99,
+      "cumulative_sales": 1929280.14
+    },
+    {
+      "quantity": 1660,
+      "orders": 226,
+      "year": 2017,
+      "month": "2017-09",
+      "sales": 87866.65,
+      "profit": 10991.56,
+      "margin": 0.1251,
+      "ytd_sales": 453161.19,
+      "ytd_profit": 65990.54,
+      "cumulative_sales": 2017146.79
+    },
+    {
+      "quantity": 1133,
+      "orders": 147,
+      "year": 2017,
+      "month": "2017-10",
+      "sales": 77776.92,
+      "profit": 9275.28,
+      "margin": 0.1193,
+      "ytd_sales": 530938.11,
+      "ytd_profit": 75265.82,
+      "cumulative_sales": 2094923.72
+    },
+    {
+      "quantity": 1840,
+      "orders": 261,
+      "year": 2017,
+      "month": "2017-11",
+      "sales": 118447.82,
+      "profit": 9690.1,
+      "margin": 0.0818,
+      "ytd_sales": 649385.94,
+      "ytd_profit": 84955.92,
+      "cumulative_sales": 2213371.54
+    },
+    {
+      "quantity": 1723,
+      "orders": 224,
+      "year": 2017,
+      "month": "2017-12",
+      "sales": 83829.32,
+      "profit": 8483.35,
+      "margin": 0.1012,
+      "ytd_sales": 733215.26,
+      "ytd_profit": 93439.27,
+      "cumulative_sales": 2297200.86
+    }
+  ],
+  "yearly": [
+    {
+      "quantity": 7581,
+      "year": 2014,
+      "sales": 484247.5,
+      "profit": 49543.97,
+      "margin": 0.1023,
+      "orders": 969,
+      "customers": 595,
+      "prev_sales": null,
+      "sales_growth": null,
+      "profit_growth": null
+    },
+    {
+      "quantity": 7979,
+      "year": 2015,
+      "sales": 470532.51,
+      "profit": 61618.6,
+      "margin": 0.131,
+      "orders": 1038,
+      "customers": 573,
+      "prev_sales": 484247.5,
+      "sales_growth": -0.0283,
+      "profit_growth": 0.2437
+    },
+    {
+      "quantity": 9837,
+      "year": 2016,
+      "sales": 609205.6,
+      "profit": 81795.17,
+      "margin": 0.1343,
+      "orders": 1315,
+      "customers": 638,
+      "prev_sales": 470532.51,
+      "sales_growth": 0.2947,
+      "profit_growth": 0.3274
+    },
+    {
+      "quantity": 12476,
+      "year": 2017,
+      "sales": 733215.26,
+      "profit": 93439.27,
+      "margin": 0.1274,
+      "orders": 1687,
+      "customers": 693,
+      "prev_sales": 609205.6,
+      "sales_growth": 0.2036,
+      "profit_growth": 0.1424
+    }
+  ],
+  "by_category": [
+    {
+      "quantity": 6939,
+      "lines": 1847,
+      "category": "Technology",
+      "sales": 836154.03,
+      "profit": 145454.95,
+      "margin": 0.174
+    },
+    {
+      "quantity": 8028,
+      "lines": 2121,
+      "category": "Furniture",
+      "sales": 741999.8,
+      "profit": 18451.27,
+      "margin": 0.0249
+    },
+    {
+      "quantity": 22906,
+      "lines": 6026,
+      "category": "Office Supplies",
+      "sales": 719047.03,
+      "profit": 122490.8,
+      "margin": 0.1704
+    }
+  ],
+  "by_sub_category": [
+    {
+      "quantity": 234,
+      "lines": 68,
+      "category": "Technology",
+      "sub_category": "Copiers",
+      "sales": 149528.03,
+      "profit": 55617.82,
+      "margin": 0.372,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 3289,
+      "lines": 889,
+      "category": "Technology",
+      "sub_category": "Phones",
+      "sales": 330007.05,
+      "profit": 44515.73,
+      "margin": 0.1349,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 2976,
+      "lines": 775,
+      "category": "Technology",
+      "sub_category": "Accessories",
+      "sales": 167380.32,
+      "profit": 41936.64,
+      "margin": 0.2505,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 5178,
+      "lines": 1370,
+      "category": "Office Supplies",
+      "sub_category": "Paper",
+      "sales": 78479.21,
+      "profit": 34053.57,
+      "margin": 0.4339,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 5974,
+      "lines": 1523,
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "sales": 203412.73,
+      "profit": 30221.76,
+      "margin": 0.1486,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 2356,
+      "lines": 617,
+      "category": "Furniture",
+      "sub_category": "Chairs",
+      "sales": 328449.1,
+      "profit": 26590.17,
+      "margin": 0.081,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 3158,
+      "lines": 846,
+      "category": "Office Supplies",
+      "sub_category": "Storage",
+      "sales": 223843.61,
+      "profit": 21278.83,
+      "margin": 0.0951,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 1729,
+      "lines": 466,
+      "category": "Office Supplies",
+      "sub_category": "Appliances",
+      "sales": 107532.16,
+      "profit": 18138.01,
+      "margin": 0.1687,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 3563,
+      "lines": 957,
+      "category": "Furniture",
+      "sub_category": "Furnishings",
+      "sales": 91705.16,
+      "profit": 13059.14,
+      "margin": 0.1424,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 906,
+      "lines": 254,
+      "category": "Office Supplies",
+      "sub_category": "Envelopes",
+      "sales": 16476.4,
+      "profit": 6964.18,
+      "margin": 0.4227,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 3000,
+      "lines": 796,
+      "category": "Office Supplies",
+      "sub_category": "Art",
+      "sales": 27118.79,
+      "profit": 6527.79,
+      "margin": 0.2407,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 1400,
+      "lines": 364,
+      "category": "Office Supplies",
+      "sub_category": "Labels",
+      "sales": 12486.31,
+      "profit": 5546.25,
+      "margin": 0.4442,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 440,
+      "lines": 115,
+      "category": "Technology",
+      "sub_category": "Machines",
+      "sales": 189238.63,
+      "profit": 3384.76,
+      "margin": 0.0179,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 914,
+      "lines": 217,
+      "category": "Office Supplies",
+      "sub_category": "Fasteners",
+      "sales": 3024.28,
+      "profit": 949.52,
+      "margin": 0.314,
+      "status": "bénéfice"
+    },
+    {
+      "quantity": 647,
+      "lines": 190,
+      "category": "Office Supplies",
+      "sub_category": "Supplies",
+      "sales": 46673.54,
+      "profit": -1189.1,
+      "margin": -0.0255,
+      "status": "perte"
+    },
+    {
+      "quantity": 868,
+      "lines": 228,
+      "category": "Furniture",
+      "sub_category": "Bookcases",
+      "sales": 114880,
+      "profit": -3472.56,
+      "margin": -0.0302,
+      "status": "perte"
+    },
+    {
+      "quantity": 1241,
+      "lines": 319,
+      "category": "Furniture",
+      "sub_category": "Tables",
+      "sales": 206965.53,
+      "profit": -17725.48,
+      "margin": -0.0856,
+      "status": "perte"
+    }
+  ],
+  "top_products_sales": [
+    {
+      "name": "Canon imageCLASS 2200 Advanced Copier",
+      "category": "Technology",
+      "sub_category": "Copiers",
+      "quantity": 20,
+      "lines": 5,
+      "rank": 1,
+      "key": "TEC-CO-10004722",
+      "sales": 61599.82,
+      "profit": 25199.93,
+      "margin": 0.4091
+    },
+    {
+      "name": "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "quantity": 31,
+      "lines": 10,
+      "rank": 2,
+      "key": "OFF-BI-10003527",
+      "sales": 27453.38,
+      "profit": 7753.04,
+      "margin": 0.2824
+    },
+    {
+      "name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "quantity": 6,
+      "lines": 1,
+      "rank": 3,
+      "key": "TEC-MA-10002412",
+      "sales": 22638.48,
+      "profit": -1811.08,
+      "margin": -0.08
+    },
+    {
+      "name": "HON 5400 Series Task Chairs for Big and Tall",
+      "category": "Furniture",
+      "sub_category": "Chairs",
+      "quantity": 39,
+      "lines": 8,
+      "rank": 4,
+      "key": "FUR-CH-10002024",
+      "sales": 21870.58,
+      "profit": 0,
+      "margin": 0
+    },
+    {
+      "name": "GBC DocuBind TL300 Electric Binding System",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "quantity": 37,
+      "lines": 11,
+      "rank": 5,
+      "key": "OFF-BI-10001359",
+      "sales": 19823.48,
+      "profit": 2233.51,
+      "margin": 0.1127
+    },
+    {
+      "name": "GBC Ibimaster 500 Manual ProClick Binding System",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "quantity": 48,
+      "lines": 9,
+      "rank": 6,
+      "key": "OFF-BI-10000545",
+      "sales": 19024.5,
+      "profit": 760.98,
+      "margin": 0.04
+    },
+    {
+      "name": "Hewlett Packard LaserJet 3310 Copier",
+      "category": "Technology",
+      "sub_category": "Copiers",
+      "quantity": 38,
+      "lines": 8,
+      "rank": 7,
+      "key": "TEC-CO-10001449",
+      "sales": 18839.69,
+      "profit": 6983.88,
+      "margin": 0.3707
+    },
+    {
+      "name": "HP Designjet T520 Inkjet Large Format Printer - 24\" Color",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "quantity": 12,
+      "lines": 3,
+      "rank": 8,
+      "key": "TEC-MA-10001127",
+      "sales": 18374.9,
+      "profit": 4094.98,
+      "margin": 0.2229
+    },
+    {
+      "name": "GBC DocuBind P400 Electric Binding System",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "quantity": 27,
+      "lines": 6,
+      "rank": 9,
+      "key": "OFF-BI-10004995",
+      "sales": 17965.07,
+      "profit": -1878.17,
+      "margin": -0.1045
+    },
+    {
+      "name": "High Speed Automatic Electric Letter Opener",
+      "category": "Office Supplies",
+      "sub_category": "Supplies",
+      "quantity": 11,
+      "lines": 3,
+      "rank": 10,
+      "key": "OFF-SU-10000151",
+      "sales": 17030.31,
+      "profit": -262,
+      "margin": -0.0154
+    }
+  ],
+  "top_products_profit": [
+    {
+      "name": "Canon imageCLASS 2200 Advanced Copier",
+      "category": "Technology",
+      "sub_category": "Copiers",
+      "quantity": 20,
+      "lines": 5,
+      "rank": 1,
+      "key": "TEC-CO-10004722",
+      "sales": 61599.82,
+      "profit": 25199.93,
+      "margin": 0.4091
+    },
+    {
+      "name": "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "quantity": 31,
+      "lines": 10,
+      "rank": 2,
+      "key": "OFF-BI-10003527",
+      "sales": 27453.38,
+      "profit": 7753.04,
+      "margin": 0.2824
+    },
+    {
+      "name": "Hewlett Packard LaserJet 3310 Copier",
+      "category": "Technology",
+      "sub_category": "Copiers",
+      "quantity": 38,
+      "lines": 8,
+      "rank": 3,
+      "key": "TEC-CO-10001449",
+      "sales": 18839.69,
+      "profit": 6983.88,
+      "margin": 0.3707
+    },
+    {
+      "name": "Canon PC1060 Personal Laser Copier",
+      "category": "Technology",
+      "sub_category": "Copiers",
+      "quantity": 19,
+      "lines": 4,
+      "rank": 4,
+      "key": "TEC-CO-10003763",
+      "sales": 11619.83,
+      "profit": 4570.93,
+      "margin": 0.3934
+    },
+    {
+      "name": "Logitech G19 Programmable Gaming Keyboard",
+      "category": "Technology",
+      "sub_category": "Accessories",
+      "quantity": 60,
+      "lines": 15,
+      "rank": 5,
+      "key": "TEC-AC-10002049",
+      "sales": 13756.54,
+      "profit": 4425.34,
+      "margin": 0.3217
+    },
+    {
+      "name": "HP Designjet T520 Inkjet Large Format Printer - 24\" Color",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "quantity": 12,
+      "lines": 3,
+      "rank": 6,
+      "key": "TEC-MA-10001127",
+      "sales": 18374.9,
+      "profit": 4094.98,
+      "margin": 0.2229
+    },
+    {
+      "name": "Ativa V4110MDD Micro-Cut Shredder",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "quantity": 11,
+      "lines": 2,
+      "rank": 7,
+      "key": "TEC-MA-10003979",
+      "sales": 7699.89,
+      "profit": 3772.95,
+      "margin": 0.49
+    },
+    {
+      "name": "3D Systems Cube Printer, 2nd Generation, Magenta",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "quantity": 11,
+      "lines": 2,
+      "rank": 8,
+      "key": "TEC-MA-10001047",
+      "sales": 14299.89,
+      "profit": 3717.97,
+      "margin": 0.26
+    },
+    {
+      "name": "Ibico EPK-21 Electric Binding System",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "quantity": 13,
+      "lines": 3,
+      "rank": 9,
+      "key": "OFF-BI-10001120",
+      "sales": 15875.92,
+      "profit": 3345.28,
+      "margin": 0.2107
+    },
+    {
+      "name": "Zebra ZM400 Thermal Label Printer",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "quantity": 6,
+      "lines": 2,
+      "rank": 10,
+      "key": "TEC-MA-10000045",
+      "sales": 6965.7,
+      "profit": 3343.54,
+      "margin": 0.48
+    }
+  ],
+  "worst_products_profit": [
+    {
+      "name": "Cubify CubeX 3D Printer Double Head Print",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "quantity": 9,
+      "lines": 3,
+      "rank": 1,
+      "key": "TEC-MA-10000418",
+      "sales": 11099.96,
+      "profit": -8879.97,
+      "margin": -0.8
+    },
+    {
+      "name": "Lexmark MX611dhe Monochrome Laser Printer",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "quantity": 18,
+      "lines": 4,
+      "rank": 2,
+      "key": "TEC-MA-10000822",
+      "sales": 16829.9,
+      "profit": -4589.97,
+      "margin": -0.2727
+    },
+    {
+      "name": "Cubify CubeX 3D Printer Triple Head Print",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "quantity": 4,
+      "lines": 1,
+      "rank": 3,
+      "key": "TEC-MA-10004125",
+      "sales": 7999.98,
+      "profit": -3839.99,
+      "margin": -0.48
+    },
+    {
+      "name": "Chromcraft Bull-Nose Wood Oval Conference Tables & Bases",
+      "category": "Furniture",
+      "sub_category": "Tables",
+      "quantity": 27,
+      "lines": 5,
+      "rank": 4,
+      "key": "FUR-TA-10000198",
+      "sales": 9917.64,
+      "profit": -2876.12,
+      "margin": -0.29
+    },
+    {
+      "name": "Bush Advantage Collection Racetrack Conference Table",
+      "category": "Furniture",
+      "sub_category": "Tables",
+      "quantity": 33,
+      "lines": 7,
+      "rank": 5,
+      "key": "FUR-TA-10001889",
+      "sales": 9544.73,
+      "profit": -1934.4,
+      "margin": -0.2027
+    },
+    {
+      "name": "GBC DocuBind P400 Electric Binding System",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "quantity": 27,
+      "lines": 6,
+      "rank": 6,
+      "key": "OFF-BI-10004995",
+      "sales": 17965.07,
+      "profit": -1878.17,
+      "margin": -0.1045
+    },
+    {
+      "name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "quantity": 6,
+      "lines": 1,
+      "rank": 7,
+      "key": "TEC-MA-10002412",
+      "sales": 22638.48,
+      "profit": -1811.08,
+      "margin": -0.08
+    },
+    {
+      "name": "Martin Yale Chadless Opener Electric Letter Opener",
+      "category": "Office Supplies",
+      "sub_category": "Supplies",
+      "quantity": 22,
+      "lines": 6,
+      "rank": 8,
+      "key": "OFF-SU-10002881",
+      "sales": 16656.2,
+      "profit": -1299.18,
+      "margin": -0.078
+    },
+    {
+      "name": "Balt Solid Wood Round Tables",
+      "category": "Furniture",
+      "sub_category": "Tables",
+      "quantity": 19,
+      "lines": 4,
+      "rank": 9,
+      "key": "FUR-TA-10001950",
+      "sales": 6518.75,
+      "profit": -1201.06,
+      "margin": -0.1842
+    },
+    {
+      "name": "BoxOffice By Design Rectangular and Half-Moon Meeting Room Tables",
+      "category": "Furniture",
+      "sub_category": "Tables",
+      "quantity": 15,
+      "lines": 3,
+      "rank": 10,
+      "key": "FUR-TA-10004289",
+      "sales": 1706.25,
+      "profit": -1148.44,
+      "margin": -0.6731
+    }
+  ],
+  "loss_products_summary": {
+    "products": 1862,
+    "loss_products": 300,
+    "total_loss": -76721.13,
+    "sales_of_loss_products": 545776.52
+  },
+  "loss_products_by_sub_category": [
+    {
+      "loss_products": 23,
+      "sub_category": "Machines",
+      "loss": -25405.37
+    },
+    {
+      "loss_products": 43,
+      "sub_category": "Tables",
+      "loss": -21492.48
+    },
+    {
+      "loss_products": 32,
+      "sub_category": "Bookcases",
+      "loss": -6962.21
+    },
+    {
+      "loss_products": 23,
+      "sub_category": "Chairs",
+      "loss": -5418.1
+    },
+    {
+      "loss_products": 39,
+      "sub_category": "Storage",
+      "loss": -4411.11
+    },
+    {
+      "loss_products": 51,
+      "sub_category": "Binders",
+      "loss": -4273.5
+    },
+    {
+      "loss_products": 24,
+      "sub_category": "Furnishings",
+      "loss": -3038.05
+    },
+    {
+      "loss_products": 12,
+      "sub_category": "Supplies",
+      "loss": -2108.51
+    },
+    {
+      "loss_products": 15,
+      "sub_category": "Appliances",
+      "loss": -1798.67
+    },
+    {
+      "loss_products": 25,
+      "sub_category": "Phones",
+      "loss": -1644.25
+    },
+    {
+      "loss_products": 6,
+      "sub_category": "Accessories",
+      "loss": -142.35
+    },
+    {
+      "loss_products": 7,
+      "sub_category": "Fasteners",
+      "loss": -26.54
+    }
+  ],
+  "top_customers_sales": [
+    {
+      "name": "Sean Miller",
+      "segment": "Home Office",
+      "quantity": 50,
+      "lines": 15,
+      "rank": 1,
+      "key": "SM-20320",
+      "sales": 25043.05,
+      "profit": -1980.74,
+      "margin": -0.0791
+    },
+    {
+      "name": "Tamara Chand",
+      "segment": "Corporate",
+      "quantity": 42,
+      "lines": 12,
+      "rank": 2,
+      "key": "TC-20980",
+      "sales": 19052.22,
+      "profit": 8981.32,
+      "margin": 0.4714
+    },
+    {
+      "name": "Raymond Buch",
+      "segment": "Consumer",
+      "quantity": 71,
+      "lines": 18,
+      "rank": 3,
+      "key": "RB-19360",
+      "sales": 15117.34,
+      "profit": 6976.1,
+      "margin": 0.4615
+    },
+    {
+      "name": "Tom Ashbrook",
+      "segment": "Home Office",
+      "quantity": 36,
+      "lines": 10,
+      "rank": 4,
+      "key": "TA-21385",
+      "sales": 14595.62,
+      "profit": 4703.79,
+      "margin": 0.3223
+    },
+    {
+      "name": "Adrian Barton",
+      "segment": "Consumer",
+      "quantity": 73,
+      "lines": 20,
+      "rank": 5,
+      "key": "AB-10105",
+      "sales": 14473.57,
+      "profit": 5444.81,
+      "margin": 0.3762
+    },
+    {
+      "name": "Ken Lonsdale",
+      "segment": "Consumer",
+      "quantity": 113,
+      "lines": 29,
+      "rank": 6,
+      "key": "KL-16645",
+      "sales": 14175.23,
+      "profit": 806.85,
+      "margin": 0.0569
+    },
+    {
+      "name": "Sanjit Chand",
+      "segment": "Consumer",
+      "quantity": 87,
+      "lines": 22,
+      "rank": 7,
+      "key": "SC-20095",
+      "sales": 14142.33,
+      "profit": 5757.41,
+      "margin": 0.4071
+    },
+    {
+      "name": "Hunter Lopez",
+      "segment": "Consumer",
+      "quantity": 50,
+      "lines": 11,
+      "rank": 8,
+      "key": "HL-15040",
+      "sales": 12873.3,
+      "profit": 5622.43,
+      "margin": 0.4368
+    },
+    {
+      "name": "Sanjit Engle",
+      "segment": "Consumer",
+      "quantity": 78,
+      "lines": 19,
+      "rank": 9,
+      "key": "SE-20110",
+      "sales": 12209.44,
+      "profit": 2650.68,
+      "margin": 0.2171
+    },
+    {
+      "name": "Christopher Conant",
+      "segment": "Consumer",
+      "quantity": 34,
+      "lines": 11,
+      "rank": 10,
+      "key": "CC-12370",
+      "sales": 12129.07,
+      "profit": 2177.05,
+      "margin": 0.1795
+    }
+  ],
+  "top_customers_profit": [
+    {
+      "name": "Tamara Chand",
+      "segment": "Corporate",
+      "quantity": 42,
+      "lines": 12,
+      "rank": 1,
+      "key": "TC-20980",
+      "sales": 19052.22,
+      "profit": 8981.32,
+      "margin": 0.4714
+    },
+    {
+      "name": "Raymond Buch",
+      "segment": "Consumer",
+      "quantity": 71,
+      "lines": 18,
+      "rank": 2,
+      "key": "RB-19360",
+      "sales": 15117.34,
+      "profit": 6976.1,
+      "margin": 0.4615
+    },
+    {
+      "name": "Sanjit Chand",
+      "segment": "Consumer",
+      "quantity": 87,
+      "lines": 22,
+      "rank": 3,
+      "key": "SC-20095",
+      "sales": 14142.33,
+      "profit": 5757.41,
+      "margin": 0.4071
+    },
+    {
+      "name": "Hunter Lopez",
+      "segment": "Consumer",
+      "quantity": 50,
+      "lines": 11,
+      "rank": 4,
+      "key": "HL-15040",
+      "sales": 12873.3,
+      "profit": 5622.43,
+      "margin": 0.4368
+    },
+    {
+      "name": "Adrian Barton",
+      "segment": "Consumer",
+      "quantity": 73,
+      "lines": 20,
+      "rank": 5,
+      "key": "AB-10105",
+      "sales": 14473.57,
+      "profit": 5444.81,
+      "margin": 0.3762
+    },
+    {
+      "name": "Tom Ashbrook",
+      "segment": "Home Office",
+      "quantity": 36,
+      "lines": 10,
+      "rank": 6,
+      "key": "TA-21385",
+      "sales": 14595.62,
+      "profit": 4703.79,
+      "margin": 0.3223
+    },
+    {
+      "name": "Christopher Martinez",
+      "segment": "Consumer",
+      "quantity": 34,
+      "lines": 10,
+      "rank": 7,
+      "key": "CM-12385",
+      "sales": 8954.02,
+      "profit": 3899.89,
+      "margin": 0.4355
+    },
+    {
+      "name": "Keith Dawkins",
+      "segment": "Corporate",
+      "quantity": 84,
+      "lines": 28,
+      "rank": 8,
+      "key": "KD-16495",
+      "sales": 8181.26,
+      "profit": 3038.63,
+      "margin": 0.3714
+    },
+    {
+      "name": "Andy Reiter",
+      "segment": "Consumer",
+      "quantity": 33,
+      "lines": 9,
+      "rank": 9,
+      "key": "AR-10540",
+      "sales": 6608.45,
+      "profit": 2884.62,
+      "margin": 0.4365
+    },
+    {
+      "name": "Daniel Raglin",
+      "segment": "Home Office",
+      "quantity": 57,
+      "lines": 13,
+      "rank": 10,
+      "key": "DR-12940",
+      "sales": 8350.87,
+      "profit": 2869.08,
+      "margin": 0.3436
+    }
+  ],
+  "by_segment": [
+    {
+      "quantity": 19521,
+      "lines": 5191,
+      "segment": "Consumer",
+      "sales": 1161401.34,
+      "profit": 134119.21,
+      "margin": 0.1155,
+      "orders": 2586,
+      "customers": 409,
+      "avg_order_value": 449.11
+    },
+    {
+      "quantity": 11608,
+      "lines": 3020,
+      "segment": "Corporate",
+      "sales": 706146.37,
+      "profit": 91979.13,
+      "margin": 0.1303,
+      "orders": 1514,
+      "customers": 236,
+      "avg_order_value": 466.41
+    },
+    {
+      "quantity": 6744,
+      "lines": 1783,
+      "segment": "Home Office",
+      "sales": 429653.15,
+      "profit": 60298.68,
+      "margin": 0.1403,
+      "orders": 909,
+      "customers": 148,
+      "avg_order_value": 472.67
+    }
+  ],
+  "segment_by_year": [
+    {
+      "quantity": 4053,
+      "lines": 1070,
+      "segment": "Consumer",
+      "year": 2014,
+      "sales": 266096.81,
+      "profit": 24319.85,
+      "margin": 0.0914
+    },
+    {
+      "quantity": 4272,
+      "lines": 1125,
+      "segment": "Consumer",
+      "year": 2015,
+      "sales": 266535.93,
+      "profit": 28460.17,
+      "margin": 0.1068
+    },
+    {
+      "quantity": 4914,
+      "lines": 1328,
+      "segment": "Consumer",
+      "year": 2016,
+      "sales": 296863.9,
+      "profit": 35770.95,
+      "margin": 0.1205
+    },
+    {
+      "quantity": 6282,
+      "lines": 1668,
+      "segment": "Consumer",
+      "year": 2017,
+      "sales": 331904.7,
+      "profit": 45568.24,
+      "margin": 0.1373
+    },
+    {
+      "quantity": 2331,
+      "lines": 611,
+      "segment": "Corporate",
+      "year": 2014,
+      "sales": 128434.87,
+      "profit": 13513.28,
+      "margin": 0.1052
+    },
+    {
+      "quantity": 2413,
+      "lines": 636,
+      "segment": "Corporate",
+      "year": 2015,
+      "sales": 128757.31,
+      "profit": 20688.32,
+      "margin": 0.1607
+    },
+    {
+      "quantity": 3106,
+      "lines": 793,
+      "segment": "Corporate",
+      "year": 2016,
+      "sales": 207106.36,
+      "profit": 30995.17,
+      "margin": 0.1497
+    },
+    {
+      "quantity": 3758,
+      "lines": 980,
+      "segment": "Corporate",
+      "year": 2017,
+      "sales": 241847.82,
+      "profit": 26782.36,
+      "margin": 0.1107
+    },
+    {
+      "quantity": 1197,
+      "lines": 312,
+      "segment": "Home Office",
+      "year": 2014,
+      "sales": 89715.81,
+      "profit": 11710.85,
+      "margin": 0.1305
+    },
+    {
+      "quantity": 1294,
+      "lines": 341,
+      "segment": "Home Office",
+      "year": 2015,
+      "sales": 75239.27,
+      "profit": 12470.11,
+      "margin": 0.1657
+    },
+    {
+      "quantity": 1817,
+      "lines": 466,
+      "segment": "Home Office",
+      "year": 2016,
+      "sales": 105235.34,
+      "profit": 15029.05,
+      "margin": 0.1428
+    },
+    {
+      "quantity": 2436,
+      "lines": 664,
+      "segment": "Home Office",
+      "year": 2017,
+      "sales": 159462.73,
+      "profit": 21088.67,
+      "margin": 0.1322
+    }
+  ],
+  "by_region": [
+    {
+      "quantity": 12266,
+      "lines": 3203,
+      "region": "West",
+      "sales": 725457.82,
+      "profit": 108418.45,
+      "margin": 0.1494,
+      "orders": 1611
+    },
+    {
+      "quantity": 10618,
+      "lines": 2848,
+      "region": "East",
+      "sales": 678781.24,
+      "profit": 91522.78,
+      "margin": 0.1348,
+      "orders": 1401
+    },
+    {
+      "quantity": 8780,
+      "lines": 2323,
+      "region": "Central",
+      "sales": 501239.89,
+      "profit": 39706.36,
+      "margin": 0.0792,
+      "orders": 1175
+    },
+    {
+      "quantity": 6209,
+      "lines": 1620,
+      "region": "South",
+      "sales": 391721.91,
+      "profit": 46749.43,
+      "margin": 0.1193,
+      "orders": 822
+    }
+  ],
+  "by_state": [
+    {
+      "region": "Central",
+      "quantity": 3724,
+      "lines": 985,
+      "state": "Texas",
+      "sales": 170188.05,
+      "profit": -25729.36,
+      "margin": -0.1512
+    },
+    {
+      "region": "East",
+      "quantity": 1759,
+      "lines": 469,
+      "state": "Ohio",
+      "sales": 78258.14,
+      "profit": -16971.38,
+      "margin": -0.2169
+    },
+    {
+      "region": "East",
+      "quantity": 2153,
+      "lines": 587,
+      "state": "Pennsylvania",
+      "sales": 116511.91,
+      "profit": -15559.96,
+      "margin": -0.1335
+    },
+    {
+      "region": "Central",
+      "quantity": 1845,
+      "lines": 492,
+      "state": "Illinois",
+      "sales": 80166.1,
+      "profit": -12607.89,
+      "margin": -0.1573
+    },
+    {
+      "region": "South",
+      "quantity": 983,
+      "lines": 249,
+      "state": "North Carolina",
+      "sales": 55603.16,
+      "profit": -7490.91,
+      "margin": -0.1347
+    },
+    {
+      "region": "West",
+      "quantity": 693,
+      "lines": 182,
+      "state": "Colorado",
+      "sales": 32108.12,
+      "profit": -6527.86,
+      "margin": -0.2033
+    },
+    {
+      "region": "South",
+      "quantity": 681,
+      "lines": 183,
+      "state": "Tennessee",
+      "sales": 30661.87,
+      "profit": -5341.69,
+      "margin": -0.1742
+    },
+    {
+      "region": "West",
+      "quantity": 862,
+      "lines": 224,
+      "state": "Arizona",
+      "sales": 35282,
+      "profit": -3427.92,
+      "margin": -0.0972
+    },
+    {
+      "region": "South",
+      "quantity": 1379,
+      "lines": 383,
+      "state": "Florida",
+      "sales": 89473.71,
+      "profit": -3399.3,
+      "margin": -0.038
+    },
+    {
+      "region": "West",
+      "quantity": 499,
+      "lines": 124,
+      "state": "Oregon",
+      "sales": 17431.15,
+      "profit": -1190.47,
+      "margin": -0.0683
+    },
+    {
+      "region": "West",
+      "quantity": 4,
+      "lines": 1,
+      "state": "Wyoming",
+      "sales": 1603.14,
+      "profit": 100.2,
+      "margin": 0.0625
+    },
+    {
+      "region": "East",
+      "quantity": 18,
+      "lines": 4,
+      "state": "West Virginia",
+      "sales": 1209.82,
+      "profit": 185.92,
+      "margin": 0.1537
+    },
+    {
+      "region": "Central",
+      "quantity": 30,
+      "lines": 7,
+      "state": "North Dakota",
+      "sales": 919.91,
+      "profit": 230.15,
+      "margin": 0.2502
+    },
+    {
+      "region": "Central",
+      "quantity": 42,
+      "lines": 12,
+      "state": "South Dakota",
+      "sales": 1315.56,
+      "profit": 394.83,
+      "margin": 0.3001
+    },
+    {
+      "region": "East",
+      "quantity": 35,
+      "lines": 8,
+      "state": "Maine",
+      "sales": 1270.53,
+      "profit": 454.49,
+      "margin": 0.3577
+    },
+    {
+      "region": "West",
+      "quantity": 64,
+      "lines": 21,
+      "state": "Idaho",
+      "sales": 4382.49,
+      "profit": 826.72,
+      "margin": 0.1886
+    },
+    {
+      "region": "Central",
+      "quantity": 74,
+      "lines": 24,
+      "state": "Kansas",
+      "sales": 2914.31,
+      "profit": 836.44,
+      "margin": 0.287
+    },
+    {
+      "region": "East",
+      "quantity": 40,
+      "lines": 10,
+      "state": "District of Columbia",
+      "sales": 2865.02,
+      "profit": 1059.59,
+      "margin": 0.3698
+    },
+    {
+      "region": "West",
+      "quantity": 151,
+      "lines": 37,
+      "state": "New Mexico",
+      "sales": 4783.52,
+      "profit": 1157.12,
+      "margin": 0.2419
+    },
+    {
+      "region": "Central",
+      "quantity": 112,
+      "lines": 30,
+      "state": "Iowa",
+      "sales": 4579.76,
+      "profit": 1183.81,
+      "margin": 0.2585
+    },
+    {
+      "region": "East",
+      "quantity": 127,
+      "lines": 27,
+      "state": "New Hampshire",
+      "sales": 7292.52,
+      "profit": 1706.5,
+      "margin": 0.234
+    },
+    {
+      "region": "South",
+      "quantity": 172,
+      "lines": 42,
+      "state": "South Carolina",
+      "sales": 8481.71,
+      "profit": 1769.06,
+      "margin": 0.2086
+    },
+    {
+      "region": "West",
+      "quantity": 56,
+      "lines": 15,
+      "state": "Montana",
+      "sales": 5589.35,
+      "profit": 1833.33,
+      "margin": 0.328
+    },
+    {
+      "region": "Central",
+      "quantity": 136,
+      "lines": 38,
+      "state": "Nebraska",
+      "sales": 7464.93,
+      "profit": 2037.09,
+      "margin": 0.2729
+    },
+    {
+      "region": "South",
+      "quantity": 156,
+      "lines": 42,
+      "state": "Louisiana",
+      "sales": 9217.03,
+      "profit": 2196.1,
+      "margin": 0.2383
+    },
+    {
+      "region": "East",
+      "quantity": 50,
+      "lines": 11,
+      "state": "Vermont",
+      "sales": 8929.37,
+      "profit": 2244.98,
+      "margin": 0.2514
+    },
+    {
+      "region": "West",
+      "quantity": 219,
+      "lines": 53,
+      "state": "Utah",
+      "sales": 11220.06,
+      "profit": 2546.53,
+      "margin": 0.227
+    },
+    {
+      "region": "South",
+      "quantity": 221,
+      "lines": 53,
+      "state": "Mississippi",
+      "sales": 10771.34,
+      "profit": 3172.98,
+      "margin": 0.2946
+    },
+    {
+      "region": "West",
+      "quantity": 168,
+      "lines": 39,
+      "state": "Nevada",
+      "sales": 16729.1,
+      "profit": 3316.77,
+      "margin": 0.1983
+    },
+    {
+      "region": "East",
+      "quantity": 281,
+      "lines": 82,
+      "state": "Connecticut",
+      "sales": 13384.36,
+      "profit": 3511.49,
+      "margin": 0.2624
+    },
+    {
+      "region": "South",
+      "quantity": 240,
+      "lines": 60,
+      "state": "Arkansas",
+      "sales": 11678.13,
+      "profit": 4008.69,
+      "margin": 0.3433
+    },
+    {
+      "region": "Central",
+      "quantity": 247,
+      "lines": 66,
+      "state": "Oklahoma",
+      "sales": 19683.39,
+      "profit": 4853.96,
+      "margin": 0.2466
+    },
+    {
+      "region": "South",
+      "quantity": 256,
+      "lines": 61,
+      "state": "Alabama",
+      "sales": 19510.64,
+      "profit": 5786.83,
+      "margin": 0.2966
+    },
+    {
+      "region": "Central",
+      "quantity": 252,
+      "lines": 66,
+      "state": "Missouri",
+      "sales": 22205.15,
+      "profit": 6436.21,
+      "margin": 0.2899
+    },
+    {
+      "region": "East",
+      "quantity": 491,
+      "lines": 135,
+      "state": "Massachusetts",
+      "sales": 28634.43,
+      "profit": 6785.5,
+      "margin": 0.237
+    },
+    {
+      "region": "East",
+      "quantity": 420,
+      "lines": 105,
+      "state": "Maryland",
+      "sales": 23705.52,
+      "profit": 7031.18,
+      "margin": 0.2966
+    },
+    {
+      "region": "East",
+      "quantity": 199,
+      "lines": 56,
+      "state": "Rhode Island",
+      "sales": 22627.96,
+      "profit": 7285.63,
+      "margin": 0.322
+    },
+    {
+      "region": "Central",
+      "quantity": 463,
+      "lines": 110,
+      "state": "Wisconsin",
+      "sales": 32114.61,
+      "profit": 8401.8,
+      "margin": 0.2616
+    },
+    {
+      "region": "East",
+      "quantity": 454,
+      "lines": 130,
+      "state": "New Jersey",
+      "sales": 35764.31,
+      "profit": 9772.91,
+      "margin": 0.2733
+    },
+    {
+      "region": "East",
+      "quantity": 367,
+      "lines": 96,
+      "state": "Delaware",
+      "sales": 27451.07,
+      "profit": 9977.37,
+      "margin": 0.3635
+    },
+    {
+      "region": "Central",
+      "quantity": 331,
+      "lines": 89,
+      "state": "Minnesota",
+      "sales": 29863.15,
+      "profit": 10823.19,
+      "margin": 0.3624
+    },
+    {
+      "region": "South",
+      "quantity": 523,
+      "lines": 139,
+      "state": "Kentucky",
+      "sales": 36591.75,
+      "profit": 11199.7,
+      "margin": 0.3061
+    },
+    {
+      "region": "South",
+      "quantity": 705,
+      "lines": 184,
+      "state": "Georgia",
+      "sales": 49095.84,
+      "profit": 16250.04,
+      "margin": 0.331
+    },
+    {
+      "region": "Central",
+      "quantity": 578,
+      "lines": 149,
+      "state": "Indiana",
+      "sales": 53555.36,
+      "profit": 18382.94,
+      "margin": 0.3433
+    },
+    {
+      "region": "South",
+      "quantity": 893,
+      "lines": 224,
+      "state": "Virginia",
+      "sales": 70636.72,
+      "profit": 18597.95,
+      "margin": 0.2633
+    },
+    {
+      "region": "Central",
+      "quantity": 946,
+      "lines": 255,
+      "state": "Michigan",
+      "sales": 76269.61,
+      "profit": 24463.19,
+      "margin": 0.3207
+    },
+    {
+      "region": "West",
+      "quantity": 1883,
+      "lines": 506,
+      "state": "Washington",
+      "sales": 138641.27,
+      "profit": 33402.65,
+      "margin": 0.2409
+    },
+    {
+      "region": "East",
+      "quantity": 4224,
+      "lines": 1128,
+      "state": "New York",
+      "sales": 310876.27,
+      "profit": 74038.55,
+      "margin": 0.2382
+    },
+    {
+      "region": "West",
+      "quantity": 7667,
+      "lines": 2001,
+      "state": "California",
+      "sales": 457687.63,
+      "profit": 76381.39,
+      "margin": 0.1669
+    }
+  ],
+  "worst_states_profit": [
+    {
+      "region": "Central",
+      "quantity": 3724,
+      "lines": 985,
+      "rank": 1,
+      "key": "Texas",
+      "sales": 170188.05,
+      "profit": -25729.36,
+      "margin": -0.1512
+    },
+    {
+      "region": "East",
+      "quantity": 1759,
+      "lines": 469,
+      "rank": 2,
+      "key": "Ohio",
+      "sales": 78258.14,
+      "profit": -16971.38,
+      "margin": -0.2169
+    },
+    {
+      "region": "East",
+      "quantity": 2153,
+      "lines": 587,
+      "rank": 3,
+      "key": "Pennsylvania",
+      "sales": 116511.91,
+      "profit": -15559.96,
+      "margin": -0.1335
+    },
+    {
+      "region": "Central",
+      "quantity": 1845,
+      "lines": 492,
+      "rank": 4,
+      "key": "Illinois",
+      "sales": 80166.1,
+      "profit": -12607.89,
+      "margin": -0.1573
+    },
+    {
+      "region": "South",
+      "quantity": 983,
+      "lines": 249,
+      "rank": 5,
+      "key": "North Carolina",
+      "sales": 55603.16,
+      "profit": -7490.91,
+      "margin": -0.1347
+    },
+    {
+      "region": "West",
+      "quantity": 693,
+      "lines": 182,
+      "rank": 6,
+      "key": "Colorado",
+      "sales": 32108.12,
+      "profit": -6527.86,
+      "margin": -0.2033
+    },
+    {
+      "region": "South",
+      "quantity": 681,
+      "lines": 183,
+      "rank": 7,
+      "key": "Tennessee",
+      "sales": 30661.87,
+      "profit": -5341.69,
+      "margin": -0.1742
+    },
+    {
+      "region": "West",
+      "quantity": 862,
+      "lines": 224,
+      "rank": 8,
+      "key": "Arizona",
+      "sales": 35282,
+      "profit": -3427.92,
+      "margin": -0.0972
+    },
+    {
+      "region": "South",
+      "quantity": 1379,
+      "lines": 383,
+      "rank": 9,
+      "key": "Florida",
+      "sales": 89473.71,
+      "profit": -3399.3,
+      "margin": -0.038
+    },
+    {
+      "region": "West",
+      "quantity": 499,
+      "lines": 124,
+      "rank": 10,
+      "key": "Oregon",
+      "sales": 17431.15,
+      "profit": -1190.47,
+      "margin": -0.0683
+    }
+  ],
+  "best_states_profit": [
+    {
+      "region": "West",
+      "quantity": 7667,
+      "lines": 2001,
+      "rank": 1,
+      "key": "California",
+      "sales": 457687.63,
+      "profit": 76381.39,
+      "margin": 0.1669
+    },
+    {
+      "region": "East",
+      "quantity": 4224,
+      "lines": 1128,
+      "rank": 2,
+      "key": "New York",
+      "sales": 310876.27,
+      "profit": 74038.55,
+      "margin": 0.2382
+    },
+    {
+      "region": "West",
+      "quantity": 1883,
+      "lines": 506,
+      "rank": 3,
+      "key": "Washington",
+      "sales": 138641.27,
+      "profit": 33402.65,
+      "margin": 0.2409
+    },
+    {
+      "region": "Central",
+      "quantity": 946,
+      "lines": 255,
+      "rank": 4,
+      "key": "Michigan",
+      "sales": 76269.61,
+      "profit": 24463.19,
+      "margin": 0.3207
+    },
+    {
+      "region": "South",
+      "quantity": 893,
+      "lines": 224,
+      "rank": 5,
+      "key": "Virginia",
+      "sales": 70636.72,
+      "profit": 18597.95,
+      "margin": 0.2633
+    },
+    {
+      "region": "Central",
+      "quantity": 578,
+      "lines": 149,
+      "rank": 6,
+      "key": "Indiana",
+      "sales": 53555.36,
+      "profit": 18382.94,
+      "margin": 0.3433
+    },
+    {
+      "region": "South",
+      "quantity": 705,
+      "lines": 184,
+      "rank": 7,
+      "key": "Georgia",
+      "sales": 49095.84,
+      "profit": 16250.04,
+      "margin": 0.331
+    },
+    {
+      "region": "South",
+      "quantity": 523,
+      "lines": 139,
+      "rank": 8,
+      "key": "Kentucky",
+      "sales": 36591.75,
+      "profit": 11199.7,
+      "margin": 0.3061
+    },
+    {
+      "region": "Central",
+      "quantity": 331,
+      "lines": 89,
+      "rank": 9,
+      "key": "Minnesota",
+      "sales": 29863.15,
+      "profit": 10823.19,
+      "margin": 0.3624
+    },
+    {
+      "region": "East",
+      "quantity": 367,
+      "lines": 96,
+      "rank": 10,
+      "key": "Delaware",
+      "sales": 27451.07,
+      "profit": 9977.37,
+      "margin": 0.3635
+    }
+  ],
+  "by_discount_band": [
+    {
+      "quantity": 18267,
+      "lines": 4798,
+      "band_order": 1,
+      "discount_band": "0 %",
+      "sales": 1087908.47,
+      "profit": 320987.6,
+      "margin": 0.2951,
+      "share_loss_lines": 0,
+      "avg_profit_per_line": 66.9
+    },
+    {
+      "quantity": 14231,
+      "lines": 3803,
+      "band_order": 2,
+      "discount_band": "1-20 %",
+      "sales": 846522.24,
+      "profit": 100785.47,
+      "margin": 0.1191,
+      "share_loss_lines": 0.1375,
+      "avg_profit_per_line": 26.5
+    },
+    {
+      "quantity": 1740,
+      "lines": 460,
+      "band_order": 3,
+      "discount_band": "21-40 %",
+      "sales": 234137.9,
+      "profit": -35817.47,
+      "margin": -0.153,
+      "share_loss_lines": 0.9022,
+      "avg_profit_per_line": -77.86
+    },
+    {
+      "quantity": 3635,
+      "lines": 933,
+      "band_order": 4,
+      "discount_band": "> 40 %",
+      "sales": 128632.25,
+      "profit": -99558.59,
+      "margin": -0.774,
+      "share_loss_lines": 1,
+      "avg_profit_per_line": -106.71
+    }
+  ],
+  "by_discount_level": [
+    {
+      "quantity": 18267,
+      "lines": 4798,
+      "discount": 0,
+      "sales": 1087908.47,
+      "profit": 320987.6,
+      "margin": 0.2951,
+      "share_loss_lines": 0
+    },
+    {
+      "quantity": 373,
+      "lines": 94,
+      "discount": 0.1,
+      "sales": 54369.35,
+      "profit": 9029.18,
+      "margin": 0.1661,
+      "share_loss_lines": 0.0426
+    },
+    {
+      "quantity": 198,
+      "lines": 52,
+      "discount": 0.15,
+      "sales": 27558.52,
+      "profit": 1418.99,
+      "margin": 0.0515,
+      "share_loss_lines": 0.3269
+    },
+    {
+      "quantity": 13660,
+      "lines": 3657,
+      "discount": 0.2,
+      "sales": 764594.37,
+      "profit": 90337.31,
+      "margin": 0.1182,
+      "share_loss_lines": 0.1373
+    },
+    {
+      "quantity": 849,
+      "lines": 227,
+      "discount": 0.3,
+      "sales": 103226.65,
+      "profit": -10369.28,
+      "margin": -0.1005,
+      "share_loss_lines": 0.9163
+    },
+    {
+      "quantity": 105,
+      "lines": 27,
+      "discount": 0.32,
+      "sales": 14493.46,
+      "profit": -2391.14,
+      "margin": -0.165,
+      "share_loss_lines": 1
+    },
+    {
+      "quantity": 786,
+      "lines": 206,
+      "discount": 0.4,
+      "sales": 116417.78,
+      "profit": -23057.05,
+      "margin": -0.1981,
+      "share_loss_lines": 0.8738
+    },
+    {
+      "quantity": 45,
+      "lines": 11,
+      "discount": 0.45,
+      "sales": 5484.97,
+      "profit": -2493.11,
+      "margin": -0.4545,
+      "share_loss_lines": 1
+    },
+    {
+      "quantity": 241,
+      "lines": 66,
+      "discount": 0.5,
+      "sales": 58918.54,
+      "profit": -20506.43,
+      "margin": -0.348,
+      "share_loss_lines": 1
+    },
+    {
+      "quantity": 501,
+      "lines": 138,
+      "discount": 0.6,
+      "sales": 6644.7,
+      "profit": -5944.66,
+      "margin": -0.8946,
+      "share_loss_lines": 1
+    },
+    {
+      "quantity": 1660,
+      "lines": 418,
+      "discount": 0.7,
+      "sales": 40620.28,
+      "profit": -40075.36,
+      "margin": -0.9866,
+      "share_loss_lines": 1
+    },
+    {
+      "quantity": 1188,
+      "lines": 300,
+      "discount": 0.8,
+      "sales": 16963.76,
+      "profit": -30539.04,
+      "margin": -1.8003,
+      "share_loss_lines": 1
+    }
+  ],
+  "discount_profit_correlation": {
+    "note": "Coefficient de Pearson au grain ligne : association observée, pas une preuve de causalité.",
+    "discount_vs_profit": {
+      "n": 9994,
+      "r": -0.2195
+    },
+    "discount_vs_line_margin": {
+      "n": 9994,
+      "r": -0.8645
+    }
+  },
+  "discount_band_by_category": [
+    {
+      "quantity": 3224,
+      "lines": 836,
+      "category": "Furniture",
+      "discount_band": "0 %",
+      "sales": 256025.27,
+      "profit": 58133.08,
+      "margin": 0.2271
+    },
+    {
+      "quantity": 2747,
+      "lines": 743,
+      "category": "Furniture",
+      "discount_band": "1-20 %",
+      "sales": 290823.78,
+      "profit": 14795.95,
+      "margin": 0.0509
+    },
+    {
+      "quantity": 1234,
+      "lines": 324,
+      "category": "Furniture",
+      "discount_band": "21-40 %",
+      "sales": 159578.21,
+      "profit": -29273.85,
+      "margin": -0.1834
+    },
+    {
+      "quantity": 823,
+      "lines": 218,
+      "category": "Furniture",
+      "discount_band": "> 40 %",
+      "sales": 35572.53,
+      "profit": -25203.9,
+      "margin": -0.7085
+    },
+    {
+      "quantity": 11886,
+      "lines": 3129,
+      "category": "Office Supplies",
+      "discount_band": "0 %",
+      "sales": 442150,
+      "profit": 130506.11,
+      "margin": 0.2952
+    },
+    {
+      "quantity": 8329,
+      "lines": 2217,
+      "category": "Office Supplies",
+      "discount_band": "1-20 %",
+      "sales": 237373.89,
+      "profit": 39124.83,
+      "margin": 0.1648
+    },
+    {
+      "quantity": 2691,
+      "lines": 680,
+      "category": "Office Supplies",
+      "discount_band": "> 40 %",
+      "sales": 39523.15,
+      "profit": -47140.14,
+      "margin": -1.1927
+    },
+    {
+      "quantity": 3157,
+      "lines": 833,
+      "category": "Technology",
+      "discount_band": "0 %",
+      "sales": 389733.2,
+      "profit": 132348.42,
+      "margin": 0.3396
+    },
+    {
+      "quantity": 3155,
+      "lines": 843,
+      "category": "Technology",
+      "discount_band": "1-20 %",
+      "sales": 318324.57,
+      "profit": 46864.69,
+      "margin": 0.1472
+    },
+    {
+      "quantity": 506,
+      "lines": 136,
+      "category": "Technology",
+      "discount_band": "21-40 %",
+      "sales": 74559.68,
+      "profit": -6543.61,
+      "margin": -0.0878
+    },
+    {
+      "quantity": 121,
+      "lines": 35,
+      "category": "Technology",
+      "discount_band": "> 40 %",
+      "sales": 53536.58,
+      "profit": -27214.55,
+      "margin": -0.5083
+    }
+  ],
+  "by_ship_mode": [
+    {
+      "lines": 543,
+      "orders": 264,
+      "min_days": 0,
+      "max_days": 1,
+      "ship_mode": "Same Day",
+      "avg_ship_days_line": 0.0442,
+      "avg_ship_days_order": 0.0455,
+      "sales": 128363.12,
+      "profit": 15891.76
+    },
+    {
+      "lines": 1538,
+      "orders": 787,
+      "min_days": 1,
+      "max_days": 4,
+      "ship_mode": "First Class",
+      "avg_ship_days_line": 2.1827,
+      "avg_ship_days_order": 2.1881,
+      "sales": 351428.42,
+      "profit": 48969.84
+    },
+    {
+      "lines": 1945,
+      "orders": 964,
+      "min_days": 1,
+      "max_days": 5,
+      "ship_mode": "Second Class",
+      "avg_ship_days_line": 3.238,
+      "avg_ship_days_order": 3.2324,
+      "sales": 459193.57,
+      "profit": 57446.64
+    },
+    {
+      "lines": 5968,
+      "orders": 2994,
+      "min_days": 3,
+      "max_days": 7,
+      "ship_mode": "Standard Class",
+      "avg_ship_days_line": 5.0065,
+      "avg_ship_days_order": 5.001,
+      "sales": 1358215.74,
+      "profit": 164088.79
+    }
+  ],
+  "control_slices": [
+    {
+      "label": "Region = West",
+      "quantity": 12266,
+      "lines": 3203,
+      "sales": 725457.82,
+      "profit": 108418.45,
+      "margin": 0.1494,
+      "orders": 1611,
+      "customers": 686,
+      "avg_order_value": 450.32,
+      "avg_ship_days_line": 3.9298
+    },
+    {
+      "label": "Category = Technology",
+      "quantity": 6939,
+      "lines": 1847,
+      "sales": 836154.03,
+      "profit": 145454.95,
+      "margin": 0.174,
+      "orders": 1544,
+      "customers": 687,
+      "avg_order_value": 541.55,
+      "avg_ship_days_line": 3.9231
+    },
+    {
+      "label": "Year = 2017",
+      "quantity": 12476,
+      "lines": 3312,
+      "sales": 733215.26,
+      "profit": 93439.27,
+      "margin": 0.1274,
+      "orders": 1687,
+      "customers": 693,
+      "avg_order_value": 434.63,
+      "avg_ship_days_line": 3.9055
+    },
+    {
+      "label": "Region = West ET Category = Furniture ET Year = 2016",
+      "quantity": 696,
+      "lines": 180,
+      "sales": 73819.64,
+      "profit": 2653.93,
+      "margin": 0.036,
+      "orders": 153,
+      "customers": 141,
+      "avg_order_value": 482.48,
+      "avg_ship_days_line": 3.9944
+    }
+  ]
+}

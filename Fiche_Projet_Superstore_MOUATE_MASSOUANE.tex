@@ -1,0 +1,45 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Fiche de projet -- Superstore}\\[5pt]
+{\large Intégration de MongoDB et Power BI}\\[6pt]
+MOUATE ALAA EDDINE et MASSOUANE ABDELATI\\
+Master ISI -- Informatique décisionnelle et Big Data
+\end{center}
+
+\section*{1. Description}
+Nous analysons les ventes et la rentabilité de Sample Superstore, un jeu de données de 9\,994 lignes de commande couvrant la période 2014--2017. Le rapport Power BI comporte cinq pages pour suivre les ventes, les produits, les régions, les clients, ainsi que les remises et la livraison.
+
+\section*{2. Outils}
+\begin{itemize}
+\item \textbf{Python} pour lire le CSV, charger les données et générer le classeur Excel.
+\item \textbf{MongoDB} pour stocker, nettoyer et agréger les données.
+\item \textbf{Excel et GitHub} pour mettre le classeur d'import à disposition.
+\item \textbf{Power BI Service, Power Query et DAX} pour importer les tables, calculer les indicateurs et créer les visuels.
+\end{itemize}
+
+\section*{3. Méthodologie}
+\begin{center}
+\textbf{CSV} $\longrightarrow$ \textbf{MongoDB} $\longrightarrow$ \textbf{Excel} $\longrightarrow$ \textbf{Power BI}
+\end{center}
+\begin{enumerate}
+\item Importer le CSV et contrôler les dates, les montants, les remises et les doublons. Sur le fichier étudié, les 9\,994 lignes ont été retenues.
+\item Calculer le chiffre d'affaires, le bénéfice, la marge et les autres indicateurs dans MongoDB, puis exporter les données nettoyées vers Excel.
+\item Construire les visuels dans Power BI et comparer leurs indicateurs avec MongoDB, sur le total et avec des filtres, notamment la région West.
+\end{enumerate}
+
+\section*{4. Difficultés rencontrées}
+\begin{itemize}
+\item \textbf{Qualité des données.} Le fichier utilise l'encodage Windows-1252. Nous l'avons lu avec Python et traité les codes postaux comme du texte pour conserver les zéros initiaux.
+\item \textbf{Import dans Power BI Web.} La connexion directe à MongoDB était indisponible dans notre environnement. Nous avons importé le classeur Excel depuis GitHub.
+\item \textbf{Carte désactivée.} Nous avons utilisé un classement en barres pour comparer le bénéfice des États.
+\end{itemize}
+\end{document}

@@ -1,0 +1,216 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}\usepackage{xurl}\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}\usepackage{graphicx,booktabs,array,xcolor,fancyhdr,caption,float,listings,hyperref,enumitem,tabularx}
+\hypersetup{colorlinks,linkcolor=black,urlcolor=blue!50!black}
+\captionsetup{labelfont=sc,font=small,labelsep=endash}
+\definecolor{cbg}{RGB}{245,245,245}
+\lstset{basicstyle=\ttfamily\scriptsize,backgroundcolor=\color{cbg},frame=single,rulecolor=\color{gray!40},breaklines=true,columns=fullflexible,keepspaces=true}
+\pagestyle{fancy}\fancyhf{}\lhead{\small MOUATE A. -- MASSOUANE A.}\rhead{\small Superstore : MongoDB et Power BI}\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\parskip}{3pt}
+\renewcommand{\contentsname}{Table des matières}\renewcommand{\figurename}{Figure}\renewcommand{\tablename}{Tableau}\sloppy
+\begin{document}
+\begin{titlepage}\centering
+\vspace*{0.3cm}\includegraphics[width=0.45\textwidth]{img/logos.png}\par\vspace{1.2cm}
+{\large Filière : Master ISI}\par\vspace{1.6cm}
+\rule{\textwidth}{0.8pt}\par\vspace{0.4cm}
+{\LARGE Rapport de Projet}\par\vspace{0.3cm}
+{\Large Power BI and MongoDB integration : Data Visualization}\par\vspace{0.2cm}
+{\large Informatique décisionnelle et Big Data -- Sujet 1}\par\vspace{0.4cm}
+\rule{\textwidth}{0.8pt}\par\vspace{1.6cm}
+\begin{minipage}[t]{0.5\textwidth}\raggedright\textbf{Réalisé par :}\\ MOUATE ALAA EDDINE\\ MASSOUANE ABDELATI\end{minipage}\hfill
+\begin{minipage}[t]{0.45\textwidth}\raggedleft\textbf{Encadré par :}\\ Pr. AGOUTI\end{minipage}\par\vfill
+{\large Année Universitaire 2026 -- 2027}\par\vspace{2cm}
+{\large 23 novembre 2026}
+\end{titlepage}
+
+\tableofcontents\newpage
+
+\section{Contexte général}
+Ce projet s'inscrit dans le module \emph{Informatique décisionnelle et Big Data}. Il met en place une chaîne décisionnelle complète. Un fichier de ventes est collecté, puis stocké et traité dans une base NoSQL orientée documents (\textbf{MongoDB}). Les résultats sont ensuite restitués de façon interactive dans un outil de BI en ligne (\textbf{Power BI Service}).
+
+Le cas étudié est \emph{Sample Superstore}, un jeu de données d'exemple très utilisé en BI. Il décrit les ventes d'une chaîne américaine de fournitures de bureau, de mobilier et de matériel technologique entre 2014 et 2017. Une ligne correspond à un produit acheté par un client dans une commande, avec son chiffre d'affaires (CA), sa quantité, sa remise et son bénéfice.
+
+L'enjeu est la \textbf{rentabilité} et pas seulement le volume : une entreprise peut vendre beaucoup tout en perdant de l'argent sur certains produits, certaines régions ou certaines politiques de remise. Le tableau de bord doit rendre ces écarts visibles.
+
+\section{Problématique et objectifs}
+\textbf{Question centrale :} comment transformer des données de ventes stockées dans MongoDB en indicateurs fiables et exploitables dans Power BI Web ?
+
+\subsection{Objectifs métier}
+\begin{itemize}[itemsep=1pt]
+\item Mesurer le CA, le bénéfice et la marge, et suivre leur évolution par mois et par année.
+\item Identifier les produits, catégories, segments, régions et États qui créent ou détruisent du bénéfice.
+\item Étudier le lien entre remise et bénéfice, et comparer les délais des modes d'expédition.
+\end{itemize}
+\subsection{Objectifs techniques}
+\begin{itemize}[itemsep=1pt]
+\item Charger le fichier brut dans MongoDB sans perte et de façon réexécutable (\texttt{raw\_sales}).
+\item Nettoyer et typer les données dans MongoDB (\texttt{sales\_clean}), avec un schéma validé et des rejets motivés.
+\item Calculer les analyses avec des pipelines d'agrégation et exporter un classeur typé pour Power BI.
+\item Construire un rapport web de cinq pages et \textbf{vérifier ses KPI contre MongoDB}.
+\end{itemize}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{7.2cm}p{6.6cm}}\toprule
+\textbf{Critère de réussite} & \textbf{État constaté}\\\midrule
+Brut = propres + rejets, aucune ligne perdue & OK : 9\,994 = 9\,994 + 0\\
+Rechargement sans doublon (idempotence) & OK : empreintes \texttt{dbHash} identiques\\
+Règles de rejet testées & OK : 10 anomalies injectées, 10 rejets motivés\\
+Export Excel = MongoDB & OK : 25/25 contrôles automatiques\\
+Rapport Power BI Web de 5 pages, privé & OK : « Superstore - MongoDB »\\
+KPI Power BI = MongoDB (global et filtrés) & OK : 0 écart (section 5.6)\\\bottomrule
+\end{tabular}\caption{Critères de réussite}\end{table}
+
+\section{Étude de l'existant : sources et jeu de données}
+\subsection{Source}
+Le fichier \texttt{Sample - Superstore.csv} (version US, 21 colonnes) compte 9\,994 lignes, 5\,009 commandes, 793 clients, 1\,862 produits, 49 États et 531 villes. Les commandes vont du 03/01/2014 au 30/12/2017. Le fichier est encodé en Windows-1252 et non en UTF-8 : 367 lignes contiennent un espace insécable. Les dates sont au format M/J/AAAA, sans zéro initial.
+
+\subsection{Problèmes de qualité relevés}
+\begin{table}[H]\centering\small
+\begin{tabular}{p{4.3cm}p{4.2cm}p{5.4cm}}\toprule
+\textbf{Contrôle} & \textbf{Résultat} & \textbf{Traitement}\\\midrule
+Valeurs manquantes & 0 & Règle : champ obligatoire vide $\Rightarrow$ rejet\\
+Doublons exacts (hors Row ID) & 1 paire (Row ID 3406/3407) & Conservés et signalés (281,37 \$)\\
+Codes postaux sans zéro initial & 438 lignes (Nord-Est) & Complétés à 5 chiffres (1852 $\to$ 01852)\\
+Product ID à plusieurs noms & 32 ID & Nom canonique déterministe\\
+Dates invalides, CA $\le 0$, remise hors $[0,1]$ & 0 & Rejet motivé si présent\\
+Bénéfices négatifs & 1\,871 lignes & Conservés : pertes réelles\\\bottomrule
+\end{tabular}\caption{Audit de qualité avant nettoyage}\end{table}
+
+\section{Architecture décisionnelle proposée}
+\begin{figure}[H]\centering\includegraphics[width=0.95\textwidth]{img/00_architecture.png}\caption{Flux : brut, nettoyage, agrégations, export, restitution}\end{figure}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{2.6cm}p{3.4cm}p{8cm}}\toprule
+\textbf{Composant} & \textbf{Choix} & \textbf{Justification}\\\midrule
+Stockage & MongoDB 7.0 & Imposé ; connexion par \texttt{MONGODB\_URI} (aucun secret dans le code)\\
+Modèle & Documents imbriqués & Sous-documents \texttt{customer}, \texttt{product}, \texttt{location} ; schéma \texttt{\$jsonSchema}\\
+Traitement & Pipelines d'agrégation & \texttt{\$convert}, \texttt{\$switch}, \texttt{\$setWindowFields}, \texttt{\$rank}, \texttt{\$shift}, \texttt{\$merge}\\
+Chargement & Python (pymongo) & Gère le Windows-1252, que \texttt{mongoimport} n'accepte pas\\
+Échange BI & Classeur Excel typé & Tableaux \texttt{Sales}, \texttt{Calendar}, \texttt{Export\_Info}\\
+Restitution & Power BI Service & Modèle sémantique, mesures DAX, rapport privé\\\bottomrule
+\end{tabular}\caption{Choix technologiques}\end{table}
+
+\paragraph{Accès de Power BI aux données.} Le compte universitaire n'a pas de licence OneDrive Entreprise. Or Power BI Web l'exige pour charger un classeur Excel. Le classeur exporté (des données publiques, sans information sensible) est donc publié dans un dépôt GitHub. Power Query Online le lit par « Lien vers le fichier », avec une authentification anonyme. Nous avons vérifié que le fichier publié est identique au fichier local (même empreinte SHA-256). Pour mettre à jour les données, on relance \texttt{./run\_all.sh}, on remplace le fichier sur GitHub, puis on actualise le modèle dans Power BI. La connexion directe (Atlas SQL et passerelle) n'est pas disponible dans cet environnement.
+
+\section{Implémentation et réalisation}
+\subsection{Chargement et nettoyage dans MongoDB}
+\texttt{01\_load\_raw.py} charge les 9\,994 lignes en texte brut dans une collection temporaire. Celle-ci est ensuite renommée de façon atomique en \texttt{raw\_sales}, si bien qu'une nouvelle exécution remplace les données sans les dupliquer. \texttt{02\_clean.js} type et contrôle chaque ligne dans MongoDB. Une ligne sans motif de rejet est insérée dans \texttt{sales\_clean}, protégée par un validateur \texttt{\$jsonSchema} strict. Les autres lignes vont dans \texttt{sales\_rejects}, avec leurs motifs.
+\begin{lstlisting}[language=Java]
+{ $set: { reasons: { $concatArrays: [
+   reason({ $eq: ["$order_date", null] }, "order_date_invalide"),
+   reason({ $lt: ["$ship_date", "$order_date"] }, "ship_date_avant_order_date"),
+   reason({ $lte: ["$sales", 0] }, "sales_non_positif") ] } } },
+discount_band: { $switch: { branches: [
+   { case: { $eq: ["$discount", 0] }, then: "0 %" },
+   { case: { $lte: ["$discount", 0.2] }, then: "1-20 %" },
+   { case: { $lte: ["$discount", 0.4] }, then: "21-40 %" } ], default: "> 40 %" } }
+\end{lstlisting}
+
+\subsection{Contrôles d'exécution}
+Le résultat sur le jeu réel est de 9\,994 lignes propres et 0 rejet. Pour prouver que les règles fonctionnent quand même, \texttt{test\_rules.py} injecte 10 anomalies dans une base de test : date du 30 février, expédition avant commande, CA négatif, remise de 1,5, etc. Les 10 lignes sont rejetées avec le bon motif. \texttt{test\_idempotence.sh} exécute la chaîne deux fois et obtient des empreintes identiques. \texttt{05\_verify.py} réconcilie CSV, brut, propre, Excel et agrégations : les \textbf{25 contrôles} sont OK.
+
+\subsection{Pipelines d'analyse}
+\texttt{03\_analyses.js} calcule 25 analyses. Les conventions sont les suivantes : la marge vaut $\sum$bénéfice$/\sum$CA, les commandes et les clients sont comptés en valeurs distinctes, et le délai moyen est pondéré par ligne.
+\begin{lstlisting}[language=Java]
+{ $group: { _id: { $dateTrunc: { date: "$order_date", unit: "month" } },
+            sales: { $sum: "$sales" }, profit: { $sum: "$profit" } } },
+{ $setWindowFields: { partitionBy: { $year: "$_id" }, sortBy: { _id: 1 },
+    output: { ytd_sales: { $sum: "$sales", window: { documents: ["unbounded","current"] } } } } }
+\end{lstlisting}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{rrrrrrr}\toprule
+CA (\$) & Bénéfice (\$) & Marge & Commandes & Clients & Panier moyen & Délai\\\midrule
+2\,297\,200,86 & 286\,397,02 & 12,47\,\% & 5\,009 & 793 & 458,61 \$ & 3,96 j\\\bottomrule
+\end{tabular}\caption{Indicateurs globaux calculés par MongoDB}\end{table}
+
+\subsection{Modèle sémantique Power BI}
+\begin{itemize}[itemsep=1pt]
+\item \textbf{Import :} Power Query Online, avec conversion des dates (numéros de série Excel convertis en type Date), de \texttt{Discount} en décimal et de \texttt{Postal Code} en texte.
+\item \textbf{Relations :} \texttt{Calendar[Date]} $\to$ \texttt{Sales[Order Date]} (1 à plusieurs, active) et \texttt{Calendar[Date]} $\to$ \texttt{Sales[Ship Date]} (inactive, utilisée avec \texttt{USERELATIONSHIP}). Elles ont été créées par script \textbf{TMDL} dans la vue TMDL du service.
+\item \textbf{19 mesures DAX} avec formats : Total Sales, Total Profit, Profit Margin \%, Total Orders, Total Customers, Avg Order Value, Avg Ship Days, Sales LY, Sales YoY \%, Sales YTD, Profit LY, Profit YoY \%, Loss Lines \%, etc.
+\end{itemize}
+\begin{lstlisting}
+measure 'Profit Margin %' = DIVIDE ( [Total Profit], [Total Sales] )
+measure 'Sales LY'  = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( 'Calendar'[Date] ) )
+measure 'Sales YoY %' = DIVIDE ( [Total Sales] - [Sales LY], [Sales LY] )
+measure 'Sales YTD' = TOTALYTD ( [Total Sales], 'Calendar'[Date] )
+\end{lstlisting}
+
+\subsection{Rapport Power BI : cinq pages}
+Le rapport « Superstore - MongoDB » est enregistré dans l'espace de travail personnel, donc privé par défaut. Il n'est pas publié sur le web.
+\begin{figure}[H]\centering\includegraphics[width=0.92\textwidth]{img/pbi_1.png}\caption{Page 1 -- Vue d'ensemble : KPI, évolution annuelle, CA vs année précédente, répartition par catégorie}\end{figure}
+\noindent\textbf{Lecture :} CA de 2,30\,M\$, bénéfice de 286,4\,k\$ et marge de 12,47\,\%. Le CA croît de 29,5\,\% en 2016 et de 20,4\,\% en 2017, après un léger recul en 2015 ($-2{,}8$\,\%). Technology pèse 36,4\,\% du CA.
+\begin{figure}[H]\centering\includegraphics[width=0.92\textwidth]{img/pbi_2.png}\caption{Page 2 -- Produits : CA et bénéfice par sous-catégorie, détail produits, part des lignes en perte}\end{figure}
+\noindent\textbf{Lecture :} Copiers est la sous-catégorie la plus rentable (55,6\,k\$). Tables ($-17{,}7$\,k\$), Bookcases et Supplies sont en perte. 18,72\,\% des lignes sont déficitaires.
+\begin{figure}[H]\centering\includegraphics[width=0.92\textwidth]{img/pbi_3.png}\caption{Page 3 -- Géographie : bénéfice par État, CA et bénéfice par région}\end{figure}
+\noindent\textbf{Lecture :} West (108,4\,k\$) et East (91,5\,k\$) dégagent le plus de bénéfice. Central a la marge la plus faible (7,9\,\%). Texas ($-25{,}7$\,k\$), Ohio et Pennsylvania sont les États les plus déficitaires. Les visuels de carte étant désactivés par l'administrateur du tenant, la carte est remplacée par un classement en barres.
+\begin{figure}[H]\centering\includegraphics[width=0.92\textwidth]{img/pbi_4.png}\caption{Page 4 -- Clients : meilleurs clients, CA par segment et par année, panier moyen}\end{figure}
+\noindent\textbf{Lecture :} Consumer apporte le plus de bénéfice (134,1\,k\$). Home Office a la meilleure marge (14,0\,\%). Le panier moyen est de 458,61\,\$.
+\begin{figure}[H]\centering\includegraphics[width=0.92\textwidth]{img/pbi_5.png}\caption{Page 5 -- Remises et livraison : bénéfice par tranche de remise, délai moyen par mode d'expédition}\end{figure}
+\noindent\textbf{Lecture (association, pas causalité) :} sans remise, la marge est de 29,5\,\%. Au-delà de 20\,\% de remise, le bénéfice devient négatif. La corrélation entre la remise et la marge de ligne vaut $r=-0{,}86$. Le délai moyen va de 0,04\,j (Same Day) à 5,0\,j (Standard).
+
+\subsection{Contrôle des KPI : Power BI vs MongoDB}
+Les mesures du modèle ont été évaluées par une requête DAX (vue Requête DAX), puis comparées aux résultats des pipelines MongoDB.
+\begin{table}[H]\centering\small
+\begin{tabular}{lrrr}\toprule
+\textbf{Indicateur / filtre} & \textbf{MongoDB} & \textbf{Power BI} & \textbf{Écart}\\\midrule
+Lignes (global) & 9\,994 & 9\,994 & 0\\
+CA / bénéfice (global) & 2\,297\,200,86 / 286\,397,02 & identique & 0\\
+Commandes / clients (global) & 5\,009 / 793 & identique & 0\\
+Region = West : CA / bénéfice & 725\,457,82 / 108\,418,45 & identique & 0\\
+Category = Technology : CA / bénéfice & 836\,154,03 / 145\,454,95 & identique & 0\\
+Année 2017 : CA / Sales LY & 733\,215,26 / 609\,205,60 & identique & 0\\
+Sales YoY \% 2017 / 2016 / 2015 & 20,36 / 29,47 / $-2{,}83$\,\% & identique & 0\\
+West + Furniture + 2016 : CA / cmd / clients & 73\,819,64 / 153 / 141 & identique & 0\\\bottomrule
+\end{tabular}\caption{Réconciliation des KPI (23/11/2026)}\end{table}
+
+\subsection{Améliorations apportées}
+\begin{itemize}[itemsep=1pt]
+\item \textbf{Modèle scripté (TMDL) :} les relations et les 19 mesures sont définies par script. Elles sont donc reproductibles et versionnables.
+\item \textbf{Validation automatique des KPI en DAX :} une requête unique compare cinq contextes de filtre aux valeurs MongoDB.
+\item \textbf{Analyse de concentration (Pareto)}, présentée ci-dessous.
+\item \textbf{Simulation de politique de remise}, également présentée ci-dessous.
+\end{itemize}
+\begin{figure}[H]\centering\includegraphics[width=0.95\textwidth]{img/08_pareto.png}\caption{Concentration du CA : clients et produits}\end{figure}
+Les 20\,\% de produits les plus vendus réalisent 77\,\% du CA, ce qui est proche de la loi 80/20. Le CA par client est beaucoup moins concentré : il faut 396 clients sur 793 (50\,\%) pour atteindre 80\,\% du CA. Le risque de dépendance à quelques clients est donc faible. Les pertes sont en revanche concentrées : les 50 produits les plus déficitaires représentent 72\,\% des pertes produit (76,7\,k\$).
+
+\textbf{Simulation des remises :} les 1\,393 lignes remisées à plus de 20\,\% ont généré 362,8\,k\$ de CA, mais $-135{,}4$\,k\$ de bénéfice. Sans ces lignes, la marge observée passe de 12,5\,\% à 21,8\,\%. Ce calcul ne prouve pas de causalité : une partie de ces ventes n'aurait peut-être pas eu lieu sans remise. Il désigne toutefois un levier prioritaire, à savoir plafonner ou cibler les remises supérieures à 20\,\%, surtout sur Tables, Bookcases et dans la région Central.
+
+\subsection{Marge par tranche de remise}
+La marge rapporte le bénéfice total au chiffre d'affaires de chaque tranche. La figure~\ref{fig:marge-remises} facilite la comparaison entre tranches de tailles différentes.
+
+\begin{figure}[H]
+\centering
+\small
+\newcommand{\barreRemise}[3]{\makebox[6.7cm][l]{\hspace{#1cm}\textcolor{#3}{\rule{#2cm}{8pt}}}}
+\begin{tabular}{@{}l@{\hspace{1em}}cr@{}}
+\toprule
+Tranche & \makebox[6.7cm][l]{\hspace{4.7cm}0\,\%} & Marge \\
+\midrule
+0\,\%       & \barreRemise{4.8}{1.77}{teal} & $+29{,}51$\,\% \\
+1--20\,\%  & \barreRemise{4.8}{0.71}{teal} & $+11{,}91$\,\% \\
+21--40\,\% & \barreRemise{3.88}{0.92}{red!70!black} & $-15{,}30$\,\% \\
+Plus de 40\,\% & \barreRemise{0.16}{4.64}{red!70!black} & $-77{,}40$\,\% \\
+\bottomrule
+\end{tabular}
+\caption{Marge par tranche de remise, calculée dans MongoDB sur l'ensemble des données}
+\label{fig:marge-remises}
+\end{figure}
+
+Les deux tranches au-delà de 20\,\% regroupent 1\,393 lignes et totalisent 135\,376,06~\$ de pertes. Pour approfondir cette association, on peut comparer les tranches à région et catégorie identiques. Les captures de la section 5.5 documentent le rapport Power BI d'origine. Cette figure provient des résultats d'agrégation enregistrés dans \texttt{results/analyses.json}.
+
+\section{Conclusion et perspectives}
+La chaîne MongoDB $\to$ Excel $\to$ Power BI Service est opérationnelle et vérifiée de bout en bout. Les données ne subissent aucune perte, le nettoyage se fait dans la base avec un schéma validé, et les 25 contrôles automatiques passent. Le rapport web de cinq pages affiche des KPI identiques à ceux de MongoDB. Sur le plan métier, la croissance est solide en 2016 et 2017, mais la rentabilité est érodée par les fortes remises, par la catégorie Furniture (marge de 2,5\,\%) et par quelques États (Texas, Ohio, Pennsylvania).
+
+\paragraph{Limites.} Power BI importe un instantané et non une connexion directe. Les visuels de carte sont désactivés sur le tenant. L'hébergement public du classeur n'est acceptable que parce que les données sont publiques.
+\paragraph{Perspectives.}
+\begin{itemize}[itemsep=1pt]
+\item Connexion directe via MongoDB Atlas SQL Interface et une passerelle, pour une actualisation planifiée.
+\item Stockage du classeur sur OneDrive ou SharePoint, pour une actualisation en un clic et un accès privé.
+\item Segments synchronisés (Date, Région, Catégorie), info-bulles et mise en forme conditionnelle des pertes.
+\item Prévision des ventes (série mensuelle) et segmentation RFM des clients.
+\end{itemize}
+\vspace{0.3cm}\noindent\textbf{Rapport Power BI (privé) :}\\ {\small\url{https://app.powerbi.com/groups/me/reports/393ca04d-6d07-4e41-b521-23f214507d11}}
+\end{document}

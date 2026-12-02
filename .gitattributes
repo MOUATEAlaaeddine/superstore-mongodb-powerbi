@@ -1,0 +1,5 @@
+# Préserver à l'octet près le CSV Windows-1252 et ses fins de ligne CRLF.
+data/*.csv binary
+*.pdf binary
+*.png binary
+*.xlsx binary
